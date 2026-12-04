@@ -1,0 +1,650 @@
+{
+  "created": "2026-12-04T11:38:52.636662+01:00",
+  "indices": {
+    "S&P 500": {
+      "price": 7405.98,
+      "pct": 0.06,
+      "date": "2026-12-03",
+      "symbol": "^GSPC",
+      "name": "S&P 500"
+    },
+    "Nasdaq 100": {
+      "price": 27610.9902,
+      "pct": 0.89,
+      "date": "2026-12-03",
+      "symbol": "^NDX",
+      "name": "Nasdaq 100"
+    },
+    "Dow Jones": {
+      "price": 51156.8711,
+      "pct": -0.2,
+      "date": "2026-12-03",
+      "symbol": "^DJI",
+      "name": "Dow Jones"
+    },
+    "Euro Stoxx 50": {
+      "price": 6208.8198,
+      "pct": -0.2,
+      "date": "2026-12-04",
+      "symbol": "^STOXX50E",
+      "name": "Euro Stoxx 50"
+    },
+    "CAC 40": {
+      "price": 8368.5498,
+      "pct": 0.04,
+      "date": "2026-12-04",
+      "symbol": "^FCHI",
+      "name": "CAC 40"
+    },
+    "DAX": {
+      "price": 25861.4492,
+      "pct": 0.19,
+      "date": "2026-12-04",
+      "symbol": "^GDAXI",
+      "name": "DAX"
+    },
+    "Marchés émergents (ETF EEM)": {
+      "price": 60.55,
+      "pct": 0.98,
+      "date": "2026-12-03",
+      "symbol": "EEM",
+      "name": "Marchés émergents (ETF EEM)"
+    },
+    "VIX": {
+      "price": 20.61,
+      "pct": 11.65,
+      "date": "2026-12-04",
+      "symbol": "^VIX",
+      "name": "VIX"
+    },
+    "Taux US 10 ans (proxy ^TNX)": {
+      "price": 5.076,
+      "pct": 0.0,
+      "date": "2026-12-03",
+      "symbol": "^TNX",
+      "name": "Taux US 10 ans (proxy ^TNX)"
+    },
+    "EUR/USD": {
+      "price": 1.08,
+      "pct": -0.4,
+      "date": "2026-12-04",
+      "symbol": "EURUSD=X",
+      "name": "EUR/USD"
+    },
+    "Pétrole Brent": {
+      "price": 90.86,
+      "pct": -2.24,
+      "date": "2026-12-04",
+      "symbol": "BZ=F",
+      "name": "Pétrole Brent"
+    }
+  },
+  "us": {
+    "Apple": {
+      "price": 346.85,
+      "pct": -1.17,
+      "date": "2026-12-03",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "sector": "Technologie",
+      "region": "US"
+    },
+    "Microsoft": {
+      "price": 467.11,
+      "pct": -1.98,
+      "date": "2026-12-03",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "sector": "Technologie",
+      "region": "US"
+    },
+    "Nvidia": {
+      "price": 150.57,
+      "pct": -0.76,
+      "date": "2026-12-03",
+      "symbol": "NVDA",
+      "name": "Nvidia",
+      "sector": "Technologie",
+      "region": "US"
+    },
+    "Alphabet": {
+      "price": 291.71,
+      "pct": 0.03,
+      "date": "2026-12-03",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "sector": "Technologie",
+      "region": "US"
+    },
+    "Amazon": {
+      "price": 258.78,
+      "pct": -1.41,
+      "date": "2026-12-03",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "sector": "Consommation",
+      "region": "US"
+    },
+    "Meta": {
+      "price": 627.51,
+      "pct": -2.91,
+      "date": "2026-12-03",
+      "symbol": "META",
+      "name": "Meta",
+      "sector": "Technologie",
+      "region": "US"
+    },
+    "Tesla": {
+      "price": 424.76,
+      "pct": 0.04,
+      "date": "2026-12-03",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "sector": "Automobile",
+      "region": "US"
+    },
+    "Broadcom": {
+      "price": 344.08,
+      "pct": 1.09,
+      "date": "2026-12-03",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "sector": "Technologie",
+      "region": "US"
+    },
+    "AMD": {
+      "price": 490.43,
+      "pct": 7.14,
+      "date": "2026-12-03",
+      "symbol": "AMD",
+      "name": "AMD",
+      "sector": "Technologie",
+      "region": "US"
+    },
+    "Intel": {
+      "price": 63.06,
+      "pct": 4.23,
+      "date": "2026-12-03",
+      "symbol": "INTC",
+      "name": "Intel",
+      "sector": "Technologie",
+      "region": "US"
+    },
+    "Netflix": {
+      "price": 59.78,
+      "pct": -0.7,
+      "date": "2026-12-03",
+      "symbol": "NFLX",
+      "name": "Netflix",
+      "sector": "Médias",
+      "region": "US"
+    },
+    "Salesforce": {
+      "price": 182.88,
+      "pct": -4.93,
+      "date": "2026-12-03",
+      "symbol": "CRM",
+      "name": "Salesforce",
+      "sector": "Technologie",
+      "region": "US"
+    },
+    "Oracle": {
+      "price": 107.69,
+      "pct": 0.47,
+      "date": "2026-12-03",
+      "symbol": "ORCL",
+      "name": "Oracle",
+      "sector": "Technologie",
+      "region": "US"
+    },
+    "Palantir": {
+      "price": 181.77,
+      "pct": -1.13,
+      "date": "2026-12-03",
+      "symbol": "PLTR",
+      "name": "Palantir",
+      "sector": "Technologie",
+      "region": "US"
+    },
+    "JPMorgan": {
+      "price": 320.91,
+      "pct": -1.29,
+      "date": "2026-12-03",
+      "symbol": "JPM",
+      "name": "JPMorgan",
+      "sector": "Banques",
+      "region": "US"
+    },
+    "Berkshire Hathaway": {
+      "price": 574.46,
+      "pct": -0.26,
+      "date": "2026-12-03",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "sector": "Finance",
+      "region": "US"
+    },
+    "Visa": {
+      "price": 430.33,
+      "pct": -0.64,
+      "date": "2026-12-03",
+      "symbol": "V",
+      "name": "Visa",
+      "sector": "Finance",
+      "region": "US"
+    },
+    "Walmart": {
+      "price": 126.04,
+      "pct": -0.47,
+      "date": "2026-12-03",
+      "symbol": "WMT",
+      "name": "Walmart",
+      "sector": "Consommation",
+      "region": "US"
+    },
+    "Eli Lilly": {
+      "price": 1390.95,
+      "pct": -1.39,
+      "date": "2026-12-03",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "sector": "Santé",
+      "region": "US"
+    },
+    "UnitedHealth": {
+      "price": 362.97,
+      "pct": 1.04,
+      "date": "2026-12-03",
+      "symbol": "UNH",
+      "name": "UnitedHealth",
+      "sector": "Santé",
+      "region": "US"
+    }
+  },
+  "eu": {
+    "ASML": {
+      "price": 1240.6,
+      "pct": -1.84,
+      "date": "2026-12-04",
+      "symbol": "ASML.AS",
+      "name": "ASML",
+      "sector": "Technologie",
+      "region": "EU"
+    },
+    "SAP": {
+      "price": 189.98,
+      "pct": 2.13,
+      "date": "2026-12-04",
+      "symbol": "SAP.DE",
+      "name": "SAP",
+      "sector": "Technologie",
+      "region": "EU"
+    },
+    "Siemens": {
+      "price": 266.1,
+      "pct": -1.17,
+      "date": "2026-12-04",
+      "symbol": "SIE.DE",
+      "name": "Siemens",
+      "sector": "Industrie",
+      "region": "EU"
+    },
+    "LVMH": {
+      "price": 398.5,
+      "pct": -0.08,
+      "date": "2026-12-04",
+      "symbol": "MC.PA",
+      "name": "LVMH",
+      "sector": "Luxe",
+      "region": "EU"
+    },
+    "TotalEnergies": {
+      "price": 81.06,
+      "pct": 0.17,
+      "date": "2026-12-04",
+      "symbol": "TTE.PA",
+      "name": "TotalEnergies",
+      "sector": "Énergie",
+      "region": "EU"
+    },
+    "Schneider Electric": {
+      "price": 232.1,
+      "pct": -2.44,
+      "date": "2026-12-04",
+      "symbol": "SU.PA",
+      "name": "Schneider Electric",
+      "sector": "Industrie",
+      "region": "EU"
+    },
+    "Airbus": {
+      "price": 202.45,
+      "pct": -0.2,
+      "date": "2026-12-04",
+      "symbol": "AIR.PA",
+      "name": "Airbus",
+      "sector": "Industrie",
+      "region": "EU"
+    },
+    "Sanofi": {
+      "price": 100.34,
+      "pct": -0.1,
+      "date": "2026-12-04",
+      "symbol": "SAN.PA",
+      "name": "Sanofi",
+      "sector": "Santé",
+      "region": "EU"
+    },
+    "Allianz": {
+      "price": 468.4,
+      "pct": 0.9,
+      "date": "2026-12-04",
+      "symbol": "ALV.DE",
+      "name": "Allianz",
+      "sector": "Assurance",
+      "region": "EU"
+    },
+    "BNP Paribas": {
+      "price": 93.36,
+      "pct": -0.15,
+      "date": "2026-12-04",
+      "symbol": "BNP.PA",
+      "name": "BNP Paribas",
+      "sector": "Banques",
+      "region": "EU"
+    },
+    "Air Liquide": {
+      "price": 195.66,
+      "pct": 0.51,
+      "date": "2026-12-04",
+      "symbol": "AI.PA",
+      "name": "Air Liquide",
+      "sector": "Industrie",
+      "region": "EU"
+    },
+    "Inditex": {
+      "price": 59.66,
+      "pct": 0.0,
+      "date": "2026-12-04",
+      "symbol": "ITX.MC",
+      "name": "Inditex",
+      "sector": "Consommation",
+      "region": "EU"
+    },
+    "Adyen": {
+      "price": 831.5,
+      "pct": -0.94,
+      "date": "2026-12-04",
+      "symbol": "ADYEN.AS",
+      "name": "Adyen",
+      "sector": "Finance",
+      "region": "EU"
+    },
+    "Infineon": {
+      "price": 46.45,
+      "pct": -2.95,
+      "date": "2026-12-04",
+      "symbol": "IFX.DE",
+      "name": "Infineon",
+      "sector": "Technologie",
+      "region": "EU"
+    },
+    "Deutsche Telekom": {
+      "price": 27.52,
+      "pct": 1.59,
+      "date": "2026-12-04",
+      "symbol": "DTE.DE",
+      "name": "Deutsche Telekom",
+      "sector": "Télécoms",
+      "region": "EU"
+    },
+    "Santander": {
+      "price": 10.72,
+      "pct": -1.16,
+      "date": "2026-12-04",
+      "symbol": "SAN.MC",
+      "name": "Santander",
+      "sector": "Banques",
+      "region": "EU"
+    },
+    "EssilorLuxottica": {
+      "price": 170.1,
+      "pct": 0.62,
+      "date": "2026-12-04",
+      "symbol": "EL.PA",
+      "name": "EssilorLuxottica",
+      "sector": "Santé",
+      "region": "EU"
+    },
+    "Hermès": {
+      "price": 1300.0,
+      "pct": 0.27,
+      "date": "2026-12-04",
+      "symbol": "RMS.PA",
+      "name": "Hermès",
+      "sector": "Luxe",
+      "region": "EU"
+    },
+    "AXA": {
+      "price": 46.33,
+      "pct": 0.63,
+      "date": "2026-12-04",
+      "symbol": "CS.PA",
+      "name": "AXA",
+      "sector": "Assurance",
+      "region": "EU"
+    },
+    "BASF": {
+      "price": 51.22,
+      "pct": 0.33,
+      "date": "2026-12-04",
+      "symbol": "BAS.DE",
+      "name": "BASF",
+      "sector": "Industrie",
+      "region": "EU"
+    }
+  },
+  "us_up": [
+    {
+      "price": 490.43,
+      "pct": 7.14,
+      "date": "2026-12-03",
+      "symbol": "AMD",
+      "name": "AMD",
+      "sector": "Technologie",
+      "region": "US"
+    },
+    {
+      "price": 63.06,
+      "pct": 4.23,
+      "date": "2026-12-03",
+      "symbol": "INTC",
+      "name": "Intel",
+      "sector": "Technologie",
+      "region": "US"
+    },
+    {
+      "price": 344.08,
+      "pct": 1.09,
+      "date": "2026-12-03",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "sector": "Technologie",
+      "region": "US"
+    },
+    {
+      "price": 362.97,
+      "pct": 1.04,
+      "date": "2026-12-03",
+      "symbol": "UNH",
+      "name": "UnitedHealth",
+      "sector": "Santé",
+      "region": "US"
+    },
+    {
+      "price": 107.69,
+      "pct": 0.47,
+      "date": "2026-12-03",
+      "symbol": "ORCL",
+      "name": "Oracle",
+      "sector": "Technologie",
+      "region": "US"
+    }
+  ],
+  "us_down": [
+    {
+      "price": 182.88,
+      "pct": -4.93,
+      "date": "2026-12-03",
+      "symbol": "CRM",
+      "name": "Salesforce",
+      "sector": "Technologie",
+      "region": "US"
+    },
+    {
+      "price": 627.51,
+      "pct": -2.91,
+      "date": "2026-12-03",
+      "symbol": "META",
+      "name": "Meta",
+      "sector": "Technologie",
+      "region": "US"
+    },
+    {
+      "price": 467.11,
+      "pct": -1.98,
+      "date": "2026-12-03",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "sector": "Technologie",
+      "region": "US"
+    },
+    {
+      "price": 258.78,
+      "pct": -1.41,
+      "date": "2026-12-03",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "sector": "Consommation",
+      "region": "US"
+    },
+    {
+      "price": 1390.95,
+      "pct": -1.39,
+      "date": "2026-12-03",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "sector": "Santé",
+      "region": "US"
+    }
+  ],
+  "eu_up": [
+    {
+      "price": 189.98,
+      "pct": 2.13,
+      "date": "2026-12-04",
+      "symbol": "SAP.DE",
+      "name": "SAP",
+      "sector": "Technologie",
+      "region": "EU"
+    },
+    {
+      "price": 27.52,
+      "pct": 1.59,
+      "date": "2026-12-04",
+      "symbol": "DTE.DE",
+      "name": "Deutsche Telekom",
+      "sector": "Télécoms",
+      "region": "EU"
+    },
+    {
+      "price": 468.4,
+      "pct": 0.9,
+      "date": "2026-12-04",
+      "symbol": "ALV.DE",
+      "name": "Allianz",
+      "sector": "Assurance",
+      "region": "EU"
+    },
+    {
+      "price": 46.33,
+      "pct": 0.63,
+      "date": "2026-12-04",
+      "symbol": "CS.PA",
+      "name": "AXA",
+      "sector": "Assurance",
+      "region": "EU"
+    },
+    {
+      "price": 170.1,
+      "pct": 0.62,
+      "date": "2026-12-04",
+      "symbol": "EL.PA",
+      "name": "EssilorLuxottica",
+      "sector": "Santé",
+      "region": "EU"
+    }
+  ],
+  "eu_down": [
+    {
+      "price": 46.45,
+      "pct": -2.95,
+      "date": "2026-12-04",
+      "symbol": "IFX.DE",
+      "name": "Infineon",
+      "sector": "Technologie",
+      "region": "EU"
+    },
+    {
+      "price": 232.1,
+      "pct": -2.44,
+      "date": "2026-12-04",
+      "symbol": "SU.PA",
+      "name": "Schneider Electric",
+      "sector": "Industrie",
+      "region": "EU"
+    },
+    {
+      "price": 1240.6,
+      "pct": -1.84,
+      "date": "2026-12-04",
+      "symbol": "ASML.AS",
+      "name": "ASML",
+      "sector": "Technologie",
+      "region": "EU"
+    },
+    {
+      "price": 266.1,
+      "pct": -1.17,
+      "date": "2026-12-04",
+      "symbol": "SIE.DE",
+      "name": "Siemens",
+      "sector": "Industrie",
+      "region": "EU"
+    },
+    {
+      "price": 10.72,
+      "pct": -1.16,
+      "date": "2026-12-04",
+      "symbol": "SAN.MC",
+      "name": "Santander",
+      "sector": "Banques",
+      "region": "EU"
+    }
+  ],
+  "news": [],
+  "weekly": [
+    "Comparaison entre les instantanés du 2026-12-01 et du 2026-12-04 (pas nécessairement le rendement officiel de la semaine).",
+    "- S&P 500 : +0.83 % entre les instantanés",
+    "- Nasdaq 100 : +2.02 % entre les instantanés",
+    "- Dow Jones : +0.66 % entre les instantanés",
+    "- Euro Stoxx 50 : +1.48 % entre les instantanés",
+    "- CAC 40 : +2.21 % entre les instantanés",
+    "- DAX : +1.28 % entre les instantanés",
+    "- Marchés émergents (ETF EEM) : +1.32 % entre les instantanés",
+    "- VIX : -2.83 % entre les instantanés",
+    "- Taux US 10 ans (proxy ^TNX) : +3.11 % entre les instantanés",
+    "- EUR/USD : -1.08 % entre les instantanés",
+    "- Pétrole Brent : +2.11 % entre les instantanés"
+  ],
+  "disclaimer": "Prix Yahoo Finance via yfinance, possiblement différés et indicatifs. Classements sur 20 entreprises par région, pas sur l’ensemble du marché."
+}
