@@ -1,263 +1,263 @@
 {
-  "date": "2026-12-17",
-  "report": "# ATLAS — Bilan du 17/12/2026\n\nPublication : 17/12/2026 02:46 (Paris). Source : Yahoo Finance via yfinance, sans garantie de temps réel.\nLes cotations sont les dernières disponibles, et peuvent être différées ; leur date de séance est indiquée. Une valeur publiée à 21 h ne constitue pas forcément la clôture américaine.\n\n## Indices et repères\n- S&P 500 : +1.17 % | 6974.0801 | séance 2026-12-16\n- Nasdaq 100 : +2.04 % | 26252.6816 | séance 2026-12-16\n- Dow Jones : +0.43 % | 47916.4219 | séance 2026-12-16\n- Euro Stoxx 50 : -1.10 % | 6008.2998 | séance 2026-12-15\n- CAC 40 : -1.12 % | 8124.02 | séance 2026-12-15\n- DAX : -0.85 % | 25141.7695 | séance 2026-12-15\n- Marchés émergents (ETF EEM) : -1.59 % | 54.79 | séance 2026-12-15\n- VIX : -6.42 % | 23.77 | séance 2026-12-16\n- Taux US 10 ans (proxy ^TNX) : +1.16 % | 4.895 | séance 2026-12-16\n- EUR/USD : -0.73 % | 1.0681 | séance 2026-12-17\n- Pétrole Brent : +2.50 % | 85.25 | séance 2026-12-16\n\n## Grandes actions américaines — 5 hausses (échantillon de 20)\n- Oracle : +9.86 % (séance 2026-12-15, prix 108.32)\n- AMD : +1.78 % (séance 2026-12-15, prix 415.79)\n- Palantir : +1.18 % (séance 2026-12-15, prix 177.96)\n- Tesla : +1.00 % (séance 2026-12-15, prix 366.18)\n- Broadcom : +0.53 % (séance 2026-12-15, prix 349.95)\n\n## Grandes actions américaines — 5 baisses (échantillon de 20)\n- Nvidia : -3.56 % (séance 2026-12-15, prix 119.22)\n- Visa : -2.71 % (séance 2026-12-15, prix 417.06)\n- Salesforce : -2.07 % (séance 2026-12-15, prix 161.1)\n- Walmart : -1.83 % (séance 2026-12-15, prix 120.36)\n- Alphabet : -1.51 % (séance 2026-12-15, prix 262.57)\n\n## Grandes actions européennes — 5 hausses (échantillon de 20)\n- Sanofi : +0.49 % (séance 2026-12-15, prix 98.72)\n- BASF : +0.26 % (séance 2026-12-15, prix 49.62)\n- Deutsche Telekom : +0.00 % (séance 2026-12-15, prix 27.18)\n- Inditex : -0.10 % (séance 2026-12-15, prix 58.34)\n- Air Liquide : -0.13 % (séance 2026-12-15, prix 184.58)\n\n## Grandes actions européennes — 5 baisses (échantillon de 20)\n- Siemens : -3.06 % (séance 2026-12-15, prix 252.0)\n- TotalEnergies : -2.75 % (séance 2026-12-15, prix 73.91)\n- EssilorLuxottica : -2.70 % (séance 2026-12-15, prix 165.55)\n- LVMH : -2.67 % (séance 2026-12-15, prix 370.4)\n- Hermès : -2.12 % (séance 2026-12-15, prix 1198.0)\n\n## Actualités françaises à consulter (titres, non vérification de causalité)\n- Wall Street termine en hausse - Investir Les Echos (Investir Les Echos) — https://news.google.com/rss/articles/CBMipAFBVV95cUxPQnVrenJhZENMcFlETVNRLXlsdkk1ZnJFQ2g1bmZkOVJmLU45YWhOb0pIQWtnR0lhNTl0T0RXcktlWEtIenhjYmM1dFk3TU9DamdMNTVpS3V2S25yTXp5cTVBRXFqV3ZlVFdxZk1QSmE1d1hvb3ZQVmxTaGhORDEtWXNnOThpdWVEQ3lPdjRDbGhzZ1EwazBPYTVxUTgzSElJZjNsaw?oc=5\n- Wall Street : Jabil bondit, les indices hésitent avant la Fed - Le Revenu (Le Revenu) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVWVaOExRbHdXQXQ3RG4zb2JLbndSRGt2M1FGSUgzZk5rUkpHTW41YVloOENyUHNWRXFBT01FWkNvZDQ3UnZJeVJqSnlQank2dEE1UnpDWkJ0MmZxckRlb2hqZkUzOUNlZXZiRVhGZmZMUnRHMGpUODFwYzhjbHE3YU1JOEJWWV9DRG9MX0YxandxWkF1dzdMQXM1WjFOZEtTbTRzeVVvYlcxQmM?oc=5\n- CAC 40 : La Bourse de Paris attendue en baisse après le nouveau repli de Wall Street - Zonebourse (Zonebourse) — https://news.google.com/rss/articles/CBMi2wFBVV95cUxQa2I4SXM5THB2aXI5M3c5c1Z4RE9qb05fZ3o4a191SVVkNVl6YUstNWJMaEFIb3ZZSFBKd0dJaW1ZdW5sWEpKNDEwSGRBS2JyNW55TkVOejV4VDQ3eUx0ZWpsaC1Da2pCOW82OUVKYk1RbElNMUh0N0tWLUp0czJtWGpmSDk1VlZTdW9Ca1VTZS1EREhOTGJwWDY4SXQxZ3NMQkVJT0dnaUUyWklweExmQzJPSU1CakdUcHlQWFFxSFJJME9xYzJZLTBTU3ZVMEFrZmMycHFqdXcxaVU?oc=5\n- Wall Street retrouve des couleurs à la faveur d'un regain d'optimisme dans l'IA - Bourse Direct (Bourse Direct) — https://news.google.com/rss/articles/CBMiwAJBVV95cUxONExpNnh3dlJiS2dFQk1WczNvS3hONmZhNEdwMmtDU2Z0ZXFsMHFuMlp4RVNsYzdfX3FRQXQzU0hIZ0ctQks4elR6WDBtNDZ3dUNxRjRQQURZTUJJTmJOVFgwWEZLQl9EQTlSSXhhejlGbk9rY3B1SWFyd0cyMVZxd1ZUVE9BcWltM3hxRWFyU0l1OS1mQndwajJLZVdJbWx6MmNsM2x3WFpuM1pZdlpLNFJsQkFESFh1VzV6TkYwZUZSb3pzNzExQk4wRW9GZTY0bGZNVXkzd0t1TjBZSkpnMGFkd2lpRHllaWJRbWR2Tk4tLTl0dzZpUDI1QzhvZ3MzRGh3MFZUNmxNWjRTQXBhR2pra0FGWThEWmw3anBLUE5leFBiSEFwMzl4T3hnNXA5bV8zSFB6V0wxQTA1SXNfXw?oc=5\n- Wall Street clôture en hausse, la tech réussit son rebond - Boursorama (Boursorama) — https://news.google.com/rss/articles/CBMizwFBVV95cUxPUllPZF9FdUhPcTVjc3FwZFJoU0ZlOGVpeGRjTWpqcXZPdVM0YWxuN0x0STQ0TnFucGpUOWY0UGRpSFVnMFpIb0NwV3NDV29tbUhweDVBcTJrY1pDcTBITXRKUEh0V1ZTUXhDbGdoaFV2NVFYckNndHBJZ0treXVsUVdFejdmQjROc096SnNmYzZWWE1UU0ttUjBIU21UMHlnZE1WUjEzQ0VtLTczb0UwMk9NN3hyVW5rS1N6c1lnakJ2WmFRYVU4OExIZHRKTnfSAdQBQVVfeXFMTXFRdGxKUnRPLUZVU1FQTFRiM2dHeUZ2b01RQ3c3YzFXLVRGZzFGZl8wWnZGcTZfR1U0Nmswd2NCUFVnOUEzNEs1TXROaFdDVmVVTmIwMVlLMHlUSlFKM3g0X0dESmNlOEFwSXRNRkJCdkM5cUJJNlVJWExQSUMyMG5GeVZOeXlsTzBZQ2t3MnZsbUFzbzc1MXhDV20tVjNQMWlUTlM0dkRYeEVEVnZZMzZSU051Qkc5aXFCX2dwRjJnVHFldkRNY1phWDBVYlVpQ1dobGE?oc=5\n- 5e séance de baisse consécutive pour le CAC 40 ! Le journal de la bourse du mercredi 16 décembre 2026 - MoneyVox (MoneyVox) — https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS2pPVGt3SFJWRTZOMndNbXp2Z1E2TllhbEU2aVBrSEppUl9QWF9KX3BNTDlQajZ2eEJoMTNpSWxGb195eUVfS3ZQUm5KVDJ4ZDZOV3hEc1VUSHFmdFl6Wk5EeTJfaFFKQTBTYnhDLWNYU1VkQ1FRakEzZlhXYzZYSnRFSDR0cTdtcllMcVB5YndKeE5aTFlKbDdGWDFQaXA1N1pKSW1URzhiWEJMYWpiaDZqVkFrcGRnOS1xYWtXX1BzNlJwaHRIMjBvajFOVk5zSHVHQmY0NjZVaWlGaktwSWFn?oc=5\n\n## Comment interpréter les hausses et baisses ?\nUn article d'actualité n'établit pas à lui seul la cause d'un mouvement. Consulte les annonces de sociétés et les sources originales avant de conclure. Le rapport ne contient pas encore de synthèse IA indépendante.",
+  "date": "2026-12-18",
+  "report": "# ATLAS — Bilan du 18/12/2026\n\nPublication : 18/12/2026 01:30 (Paris). Source : Yahoo Finance via yfinance, sans garantie de temps réel.\nLes cotations sont les dernières disponibles, et peuvent être différées ; leur date de séance est indiquée. Une valeur publiée à 21 h ne constitue pas forcément la clôture américaine.\n\n## Indices et repères\n- S&P 500 : +3.19 % | 7196.6001 | séance 2026-12-17\n- Nasdaq 100 : +4.39 % | 27406.2949 | séance 2026-12-17\n- Dow Jones : +2.21 % | 48973.7891 | séance 2026-12-17\n- Euro Stoxx 50 : -0.99 % | 5948.7202 | séance 2026-12-16\n- CAC 40 : -1.37 % | 8012.9502 | séance 2026-12-16\n- DAX : -1.27 % | 24823.3691 | séance 2026-12-16\n- Marchés émergents (ETF EEM) : +3.01 % | 57.53 | séance 2026-12-17\n- VIX : -14.26 % | 20.38 | séance 2026-12-17\n- Taux US 10 ans (proxy ^TNX) : +1.55 % | 4.971 | séance 2026-12-17\n- EUR/USD : +0.51 % | 1.0726 | séance 2026-12-18\n- Pétrole Brent : +1.29 % | 87.29 | séance 2026-12-17\n\n## Grandes actions américaines — 5 hausses (échantillon de 20)\n- Nvidia : +11.75 % (séance 2026-12-17, prix 137.77)\n- AMD : +11.60 % (séance 2026-12-17, prix 507.18)\n- Intel : +9.21 % (séance 2026-12-17, prix 58.59)\n- Broadcom : +7.87 % (séance 2026-12-17, prix 389.05)\n- Oracle : +6.75 % (séance 2026-12-17, prix 120.01)\n\n## Grandes actions américaines — 5 baisses (échantillon de 20)\n- Eli Lilly : -0.46 % (séance 2026-12-17, prix 1325.0)\n- Walmart : +0.58 % (séance 2026-12-17, prix 120.12)\n- Apple : +0.66 % (séance 2026-12-17, prix 328.73)\n- Visa : +1.12 % (séance 2026-12-17, prix 423.64)\n- Netflix : +1.48 % (séance 2026-12-17, prix 60.48)\n\n## Grandes actions européennes — 5 hausses (échantillon de 20)\n- ASML : +2.39 % (séance 2026-12-16, prix 1226.0)\n- Infineon : +1.20 % (séance 2026-12-16, prix 45.19)\n- Allianz : -0.02 % (séance 2026-12-16, prix 450.1)\n- AXA : -0.11 % (séance 2026-12-16, prix 45.96)\n- TotalEnergies : -0.15 % (séance 2026-12-16, prix 73.8)\n\n## Grandes actions européennes — 5 baisses (échantillon de 20)\n- LVMH : -3.43 % (séance 2026-12-16, prix 357.7)\n- EssilorLuxottica : -3.11 % (séance 2026-12-16, prix 160.4)\n- Hermès : -2.75 % (séance 2026-12-16, prix 1165.0)\n- Siemens : -2.56 % (séance 2026-12-16, prix 245.55)\n- SAP : -2.45 % (séance 2026-12-16, prix 179.08)\n\n## Actualités françaises à consulter (titres, non vérification de causalité)\n- Réunion de la BCE sans surprise, le Cac 40 se reprend, mais grâce au net rebond de la tech à Wall Street - Investir Les Echos (Investir Les Echos) — https://news.google.com/rss/articles/CBMigwJBVV95cUxNYmd3MlVoNUUxdDNrQVhXNTVqLS1xX1Jvd0wzS25UcGFXc3l4NVE5d0J5YXNodVBSMnk0eVlaV2MzS3J2d0syWlhoeERoUmxxMUJtT3lNdEtDSmJ5QVVwd2djU2NIWmZORUZSWGlBdXQ0YjVWX0tuMzBnRU5WZm9heUlpN0Q0Q1hqY3NvYW9DbXRTLVIwUl8yVl9qaHE2dW9KcWdHM2xXZ3VnLWFSamxvUWtzV0duTWszN09JZUp1UE1SVjNrT19tTGdVYlUzcTZVQlhtTTBIYTJpNmtKdlo3eF9IY2UwMVAzSHRuY0laOHM1dVFRS2NzdXF3TnNUNG1Bd0tV?oc=5\n- Nvidia amplifie la hausse de Wall Street - Boursorama (Boursorama) — https://news.google.com/rss/articles/CBMiugFBVV95cUxPUHFicFBKcG12NmhRU0x2ZTJkVmFiXy1GbW1teExRMmRjbmZNTDVxbWM0clZOMlJCV240VkN6T3FhWExrRWlqODQyZFpFMGYyY1dIUUY4ZV85X3VhWmRnQUozeElJc2EtWVF2anYtcnE2b3Z3RXktMGxUZ1NhbWlEQTZnNlVaOEFIbXNUa3RZdTE4dlZqaWZfR0lhOERQZXFZMm1nOWlVejgzcUtzcnlyU0Z6YzhyTEFkNUHSAb8BQVVfeXFMUEN6SjI2YkkxajVGVWo3VlhVM0Y1WkVER0R5NXFzMXkzMV9MQm9yXzF0OUVtMGZZaGlaUnhhSHAtNzVhNGlGSGZ4YmVfcGdjUDFKN0JxR3BUWWR1Mk5UeExjMW5Od3gyV2NhaGsybVdQOFdyZkg4WVZFenFYRThkRzlZZm5TWXNMcVoxQXJtbVphbzNIeFl2SHRkdU5DeTdHNmpVN01DbzRvNW9CZk50NEJ5VWtPdFZUQ21ORjdWYkk?oc=5\n- Wall Street : le Nasdaq bondit de près de 3 %, Nvidia s'envole - Le Revenu (Le Revenu) — https://news.google.com/rss/articles/CBMisgFBVV95cUxOV2JZd1IySm5RZ19CN3BPZGxXaFRhcGNfdExWb2pkOWZQQ0laVmNZbHpmT2h5N2xoOUx4ZTFGX1M2NnZLRUkySXp6a1BYTmZJR3lnQmw2a2RoZXNFemxtZWdvRkR2UUtQTUhrb200cWoxZm9qUVNGSnBHUTlwbXlDQ3pDR1VtYUpuTGRkcGd3ZlJUOHcyNE1iVW9jUExFQkw4Z1FUZU5PZV82WnJCSXBMUmp3?oc=5\n- Nvidia amplifie la hausse de Wall Street - TradingView (TradingView) — https://news.google.com/rss/articles/CBMid0FVX3lxTE9peHQtZ0pOdFVBOEVrNU81WFgxZHFzRUVzM05xWVNEb0U2WkZBckliaHRhSlRZN0RUSE40QmR4aUROWEZGS3BBQW8wRHZqT1dmRHFzeHIwYTk4M1h6eHRBOW05clBOdFNUb3B0WWdSc3pKbTVvYmJr?oc=5\n- Wall Street ouvre en forte hausse, la tech poursuit son rebond - Bourse Direct (Bourse Direct) — https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOXQwS2tPZ1pxNGIyYlR2emE5Wm1HazBSdVFoLXBEQkM2OEhvMGdTcWVXcEFvSUNjRzJtRHdwQ09JeDdsU2IzM1Y2ZmpwcDUzOV9pOUViUjZuSnV5dDRSNEdhX2N5NGhiM2MxeFJjSWJEWjVVS09uYUQ2UHFpVERMR3l0U3pnb09RclJpWFAxcGxJeEZNYlh2NWRWSV9uTjBrWm5mV0luMzMyOHZrWlRMbVFCdUhmSnVKSXFMRU91TUtLakIyTWlVNEhoZzFMREdqSFdjS3NHbVlxeTZYN2lia09NTEJ4OXVZb2d2M1YxMkdKUQ?oc=5\n- Wall Street ouvre en forte hausse, la tech poursuit son rebond - Yahoo Finance France (Yahoo Finance France) — https://news.google.com/rss/articles/CBMijgFBVV95cUxNMkdfNE9UaU9ONDdDZ05XRU5EeHd4dV92UjV5NXVFTEhkcFkzbjZOTEQ5UjVyNmFrT19pNFdrV2FHOUFNXzBCSzRVWDY0TG04VDZfaF93a1FMckdIWmxDVFdTTGd3YlpyVFNtZ0tUWk04alQ4VnhfYnFySUEtcjBGaW05SFh4Q1diWDhPdGJn?oc=5\n\n## Bilan hebdomadaire — observations disponibles\nComparaison entre les instantanés du 2026-12-15 et du 2026-12-18 (pas nécessairement le rendement officiel de la semaine).\n- S&P 500 : +3.22 % entre les instantanés\n- Nasdaq 100 : +5.27 % entre les instantanés\n- Dow Jones : +1.60 % entre les instantanés\n- Euro Stoxx 50 : -1.18 % entre les instantanés\n- CAC 40 : -1.51 % entre les instantanés\n- DAX : -1.36 % entre les instantanés\n- Marchés émergents (ETF EEM) : +4.45 % entre les instantanés\n- VIX : -17.05 % entre les instantanés\n- Taux US 10 ans (proxy ^TNX) : +2.35 % entre les instantanés\n- EUR/USD : -0.20 % entre les instantanés\n- Pétrole Brent : +6.05 % entre les instantanés\n\n## Comment interpréter les hausses et baisses ?\nUn article d'actualité n'établit pas à lui seul la cause d'un mouvement. Consulte les annonces de sociétés et les sources originales avant de conclure. Le rapport ne contient pas encore de synthèse IA indépendante.",
   "snapshot": {
-    "created": "2026-12-17T02:46:09.627724+01:00",
+    "created": "2026-12-18T01:30:17.358242+01:00",
     "indices": {
       "S&P 500": {
-        "price": 6974.0801,
-        "pct": 1.17,
-        "date": "2026-12-16",
+        "price": 7196.6001,
+        "pct": 3.19,
+        "date": "2026-12-17",
         "symbol": "^GSPC",
         "name": "S&P 500"
       },
       "Nasdaq 100": {
-        "price": 26252.6816,
-        "pct": 2.04,
-        "date": "2026-12-16",
+        "price": 27406.2949,
+        "pct": 4.39,
+        "date": "2026-12-17",
         "symbol": "^NDX",
         "name": "Nasdaq 100"
       },
       "Dow Jones": {
-        "price": 47916.4219,
-        "pct": 0.43,
-        "date": "2026-12-16",
+        "price": 48973.7891,
+        "pct": 2.21,
+        "date": "2026-12-17",
         "symbol": "^DJI",
         "name": "Dow Jones"
       },
       "Euro Stoxx 50": {
-        "price": 6008.2998,
-        "pct": -1.1,
-        "date": "2026-12-15",
+        "price": 5948.7202,
+        "pct": -0.99,
+        "date": "2026-12-16",
         "symbol": "^STOXX50E",
         "name": "Euro Stoxx 50"
       },
       "CAC 40": {
-        "price": 8124.02,
-        "pct": -1.12,
-        "date": "2026-12-15",
+        "price": 8012.9502,
+        "pct": -1.37,
+        "date": "2026-12-16",
         "symbol": "^FCHI",
         "name": "CAC 40"
       },
       "DAX": {
-        "price": 25141.7695,
-        "pct": -0.85,
-        "date": "2026-12-15",
+        "price": 24823.3691,
+        "pct": -1.27,
+        "date": "2026-12-16",
         "symbol": "^GDAXI",
         "name": "DAX"
       },
       "Marchés émergents (ETF EEM)": {
-        "price": 54.79,
-        "pct": -1.59,
-        "date": "2026-12-15",
+        "price": 57.53,
+        "pct": 3.01,
+        "date": "2026-12-17",
         "symbol": "EEM",
         "name": "Marchés émergents (ETF EEM)"
       },
       "VIX": {
-        "price": 23.77,
-        "pct": -6.42,
-        "date": "2026-12-16",
+        "price": 20.38,
+        "pct": -14.26,
+        "date": "2026-12-17",
         "symbol": "^VIX",
         "name": "VIX"
       },
       "Taux US 10 ans (proxy ^TNX)": {
-        "price": 4.895,
-        "pct": 1.16,
-        "date": "2026-12-16",
+        "price": 4.971,
+        "pct": 1.55,
+        "date": "2026-12-17",
         "symbol": "^TNX",
         "name": "Taux US 10 ans (proxy ^TNX)"
       },
       "EUR/USD": {
-        "price": 1.0681,
-        "pct": -0.73,
-        "date": "2026-12-17",
+        "price": 1.0726,
+        "pct": 0.51,
+        "date": "2026-12-18",
         "symbol": "EURUSD=X",
         "name": "EUR/USD"
       },
       "Pétrole Brent": {
-        "price": 85.25,
-        "pct": 2.5,
-        "date": "2026-12-16",
+        "price": 87.29,
+        "pct": 1.29,
+        "date": "2026-12-17",
         "symbol": "BZ=F",
         "name": "Pétrole Brent"
       }
     },
     "us": {
       "Apple": {
-        "price": 327.68,
-        "pct": -1.5,
-        "date": "2026-12-15",
+        "price": 328.73,
+        "pct": 0.66,
+        "date": "2026-12-17",
         "symbol": "AAPL",
         "name": "Apple",
         "sector": "Technologie",
         "region": "US"
       },
       "Microsoft": {
-        "price": 422.28,
-        "pct": -1.38,
-        "date": "2026-12-15",
+        "price": 439.2,
+        "pct": 4.0,
+        "date": "2026-12-17",
         "symbol": "MSFT",
         "name": "Microsoft",
         "sector": "Technologie",
         "region": "US"
       },
       "Nvidia": {
-        "price": 119.22,
-        "pct": -3.56,
-        "date": "2026-12-15",
+        "price": 137.77,
+        "pct": 11.75,
+        "date": "2026-12-17",
         "symbol": "NVDA",
         "name": "Nvidia",
         "sector": "Technologie",
         "region": "US"
       },
       "Alphabet": {
-        "price": 262.57,
-        "pct": -1.51,
-        "date": "2026-12-15",
+        "price": 279.92,
+        "pct": 5.23,
+        "date": "2026-12-17",
         "symbol": "GOOGL",
         "name": "Alphabet",
         "sector": "Technologie",
         "region": "US"
       },
       "Amazon": {
-        "price": 250.87,
-        "pct": -0.95,
-        "date": "2026-12-15",
+        "price": 259.43,
+        "pct": 3.65,
+        "date": "2026-12-17",
         "symbol": "AMZN",
         "name": "Amazon",
         "sector": "Consommation",
         "region": "US"
       },
       "Meta": {
-        "price": 657.72,
-        "pct": -0.22,
-        "date": "2026-12-15",
+        "price": 703.8,
+        "pct": 3.82,
+        "date": "2026-12-17",
         "symbol": "META",
         "name": "Meta",
         "sector": "Technologie",
         "region": "US"
       },
       "Tesla": {
-        "price": 366.18,
-        "pct": 1.0,
-        "date": "2026-12-15",
+        "price": 376.03,
+        "pct": 3.43,
+        "date": "2026-12-17",
         "symbol": "TSLA",
         "name": "Tesla",
         "sector": "Automobile",
         "region": "US"
       },
       "Broadcom": {
-        "price": 349.95,
-        "pct": 0.53,
-        "date": "2026-12-15",
+        "price": 389.05,
+        "pct": 7.87,
+        "date": "2026-12-17",
         "symbol": "AVGO",
         "name": "Broadcom",
         "sector": "Technologie",
         "region": "US"
       },
       "AMD": {
-        "price": 415.79,
-        "pct": 1.78,
-        "date": "2026-12-15",
+        "price": 507.18,
+        "pct": 11.6,
+        "date": "2026-12-17",
         "symbol": "AMD",
         "name": "AMD",
         "sector": "Technologie",
         "region": "US"
       },
       "Intel": {
-        "price": 51.32,
-        "pct": -1.04,
-        "date": "2026-12-15",
+        "price": 58.59,
+        "pct": 9.21,
+        "date": "2026-12-17",
         "symbol": "INTC",
         "name": "Intel",
         "sector": "Technologie",
         "region": "US"
       },
       "Netflix": {
-        "price": 58.57,
-        "pct": -1.41,
-        "date": "2026-12-15",
+        "price": 60.48,
+        "pct": 1.48,
+        "date": "2026-12-17",
         "symbol": "NFLX",
         "name": "Netflix",
         "sector": "Médias",
         "region": "US"
       },
       "Salesforce": {
-        "price": 161.1,
-        "pct": -2.07,
-        "date": "2026-12-15",
+        "price": 159.24,
+        "pct": 1.58,
+        "date": "2026-12-17",
         "symbol": "CRM",
         "name": "Salesforce",
         "sector": "Technologie",
         "region": "US"
       },
       "Oracle": {
-        "price": 108.32,
-        "pct": 9.86,
-        "date": "2026-12-15",
+        "price": 120.01,
+        "pct": 6.75,
+        "date": "2026-12-17",
         "symbol": "ORCL",
         "name": "Oracle",
         "sector": "Technologie",
         "region": "US"
       },
       "Palantir": {
-        "price": 177.96,
-        "pct": 1.18,
-        "date": "2026-12-15",
+        "price": 194.8,
+        "pct": 6.47,
+        "date": "2026-12-17",
         "symbol": "PLTR",
         "name": "Palantir",
         "sector": "Technologie",
         "region": "US"
       },
       "JPMorgan": {
-        "price": 290.41,
-        "pct": -1.25,
-        "date": "2026-12-15",
+        "price": 300.9,
+        "pct": 3.04,
+        "date": "2026-12-17",
         "symbol": "JPM",
         "name": "JPMorgan",
         "sector": "Banques",
         "region": "US"
       },
       "Berkshire Hathaway": {
-        "price": 554.25,
-        "pct": -1.27,
-        "date": "2026-12-15",
+        "price": 566.62,
+        "pct": 1.51,
+        "date": "2026-12-17",
         "symbol": "BRK-B",
         "name": "Berkshire Hathaway",
         "sector": "Finance",
         "region": "US"
       },
       "Visa": {
-        "price": 417.06,
-        "pct": -2.71,
-        "date": "2026-12-15",
+        "price": 423.64,
+        "pct": 1.12,
+        "date": "2026-12-17",
         "symbol": "V",
         "name": "Visa",
         "sector": "Finance",
         "region": "US"
       },
       "Walmart": {
-        "price": 120.36,
-        "pct": -1.83,
-        "date": "2026-12-15",
+        "price": 120.12,
+        "pct": 0.58,
+        "date": "2026-12-17",
         "symbol": "WMT",
         "name": "Walmart",
         "sector": "Consommation",
         "region": "US"
       },
       "Eli Lilly": {
-        "price": 1347.48,
-        "pct": -1.16,
-        "date": "2026-12-15",
+        "price": 1325.0,
+        "pct": -0.46,
+        "date": "2026-12-17",
         "symbol": "LLY",
         "name": "Eli Lilly",
         "sector": "Santé",
         "region": "US"
       },
       "UnitedHealth": {
-        "price": 337.76,
-        "pct": -0.61,
-        "date": "2026-12-15",
+        "price": 349.16,
+        "pct": 3.03,
+        "date": "2026-12-17",
         "symbol": "UNH",
         "name": "UnitedHealth",
         "sector": "Santé",
@@ -266,180 +266,180 @@
     },
     "eu": {
       "ASML": {
-        "price": 1197.4,
-        "pct": -1.42,
-        "date": "2026-12-15",
+        "price": 1226.0,
+        "pct": 2.39,
+        "date": "2026-12-16",
         "symbol": "ASML.AS",
         "name": "ASML",
         "sector": "Technologie",
         "region": "EU"
       },
       "SAP": {
-        "price": 183.58,
-        "pct": -0.24,
-        "date": "2026-12-15",
+        "price": 179.08,
+        "pct": -2.45,
+        "date": "2026-12-16",
         "symbol": "SAP.DE",
         "name": "SAP",
         "sector": "Technologie",
         "region": "EU"
       },
       "Siemens": {
-        "price": 252.0,
-        "pct": -3.06,
-        "date": "2026-12-15",
+        "price": 245.55,
+        "pct": -2.56,
+        "date": "2026-12-16",
         "symbol": "SIE.DE",
         "name": "Siemens",
         "sector": "Industrie",
         "region": "EU"
       },
       "LVMH": {
-        "price": 370.4,
-        "pct": -2.67,
-        "date": "2026-12-15",
+        "price": 357.7,
+        "pct": -3.43,
+        "date": "2026-12-16",
         "symbol": "MC.PA",
         "name": "LVMH",
         "sector": "Luxe",
         "region": "EU"
       },
       "TotalEnergies": {
-        "price": 73.91,
-        "pct": -2.75,
-        "date": "2026-12-15",
+        "price": 73.8,
+        "pct": -0.15,
+        "date": "2026-12-16",
         "symbol": "TTE.PA",
         "name": "TotalEnergies",
         "sector": "Énergie",
         "region": "EU"
       },
       "Schneider Electric": {
-        "price": 222.8,
-        "pct": -1.96,
-        "date": "2026-12-15",
+        "price": 221.1,
+        "pct": -0.76,
+        "date": "2026-12-16",
         "symbol": "SU.PA",
         "name": "Schneider Electric",
         "sector": "Industrie",
         "region": "EU"
       },
       "Airbus": {
-        "price": 200.1,
-        "pct": -0.2,
-        "date": "2026-12-15",
+        "price": 195.72,
+        "pct": -2.19,
+        "date": "2026-12-16",
         "symbol": "AIR.PA",
         "name": "Airbus",
         "sector": "Industrie",
         "region": "EU"
       },
       "Sanofi": {
-        "price": 98.72,
-        "pct": 0.49,
-        "date": "2026-12-15",
+        "price": 97.58,
+        "pct": -1.15,
+        "date": "2026-12-16",
         "symbol": "SAN.PA",
         "name": "Sanofi",
         "sector": "Santé",
         "region": "EU"
       },
       "Allianz": {
-        "price": 450.2,
-        "pct": -0.68,
-        "date": "2026-12-15",
+        "price": 450.1,
+        "pct": -0.02,
+        "date": "2026-12-16",
         "symbol": "ALV.DE",
         "name": "Allianz",
         "sector": "Assurance",
         "region": "EU"
       },
       "BNP Paribas": {
-        "price": 90.14,
-        "pct": -1.75,
-        "date": "2026-12-15",
+        "price": 89.34,
+        "pct": -0.89,
+        "date": "2026-12-16",
         "symbol": "BNP.PA",
         "name": "BNP Paribas",
         "sector": "Banques",
         "region": "EU"
       },
       "Air Liquide": {
-        "price": 184.58,
-        "pct": -0.13,
-        "date": "2026-12-15",
+        "price": 181.64,
+        "pct": -1.59,
+        "date": "2026-12-16",
         "symbol": "AI.PA",
         "name": "Air Liquide",
         "sector": "Industrie",
         "region": "EU"
       },
       "Inditex": {
-        "price": 58.34,
-        "pct": -0.1,
-        "date": "2026-12-15",
+        "price": 57.84,
+        "pct": -0.86,
+        "date": "2026-12-16",
         "symbol": "ITX.MC",
         "name": "Inditex",
         "sector": "Consommation",
         "region": "EU"
       },
       "Adyen": {
-        "price": 801.4,
-        "pct": -0.52,
-        "date": "2026-12-15",
+        "price": 793.8,
+        "pct": -0.95,
+        "date": "2026-12-16",
         "symbol": "ADYEN.AS",
         "name": "Adyen",
         "sector": "Finance",
         "region": "EU"
       },
       "Infineon": {
-        "price": 44.655,
-        "pct": -0.53,
-        "date": "2026-12-15",
+        "price": 45.19,
+        "pct": 1.2,
+        "date": "2026-12-16",
         "symbol": "IFX.DE",
         "name": "Infineon",
         "sector": "Technologie",
         "region": "EU"
       },
       "Deutsche Telekom": {
-        "price": 27.18,
-        "pct": 0.0,
-        "date": "2026-12-15",
+        "price": 26.93,
+        "pct": -0.92,
+        "date": "2026-12-16",
         "symbol": "DTE.DE",
         "name": "Deutsche Telekom",
         "sector": "Télécoms",
         "region": "EU"
       },
       "Santander": {
-        "price": 10.138,
-        "pct": -1.29,
-        "date": "2026-12-15",
+        "price": 9.988,
+        "pct": -1.48,
+        "date": "2026-12-16",
         "symbol": "SAN.MC",
         "name": "Santander",
         "sector": "Banques",
         "region": "EU"
       },
       "EssilorLuxottica": {
-        "price": 165.55,
-        "pct": -2.7,
-        "date": "2026-12-15",
+        "price": 160.4,
+        "pct": -3.11,
+        "date": "2026-12-16",
         "symbol": "EL.PA",
         "name": "EssilorLuxottica",
         "sector": "Santé",
         "region": "EU"
       },
       "Hermès": {
-        "price": 1198.0,
-        "pct": -2.12,
-        "date": "2026-12-15",
+        "price": 1165.0,
+        "pct": -2.75,
+        "date": "2026-12-16",
         "symbol": "RMS.PA",
         "name": "Hermès",
         "sector": "Luxe",
         "region": "EU"
       },
       "AXA": {
-        "price": 46.01,
-        "pct": -0.8,
-        "date": "2026-12-15",
+        "price": 45.96,
+        "pct": -0.11,
+        "date": "2026-12-16",
         "symbol": "CS.PA",
         "name": "AXA",
         "sector": "Assurance",
         "region": "EU"
       },
       "BASF": {
-        "price": 49.62,
-        "pct": 0.26,
-        "date": "2026-12-15",
+        "price": 48.925,
+        "pct": -1.4,
+        "date": "2026-12-16",
         "symbol": "BAS.DE",
         "name": "BASF",
         "sector": "Industrie",
@@ -448,267 +448,280 @@
     },
     "us_up": [
       {
-        "price": 108.32,
-        "pct": 9.86,
-        "date": "2026-12-15",
-        "symbol": "ORCL",
-        "name": "Oracle",
-        "sector": "Technologie",
-        "region": "US"
-      },
-      {
-        "price": 415.79,
-        "pct": 1.78,
-        "date": "2026-12-15",
-        "symbol": "AMD",
-        "name": "AMD",
-        "sector": "Technologie",
-        "region": "US"
-      },
-      {
-        "price": 177.96,
-        "pct": 1.18,
-        "date": "2026-12-15",
-        "symbol": "PLTR",
-        "name": "Palantir",
-        "sector": "Technologie",
-        "region": "US"
-      },
-      {
-        "price": 366.18,
-        "pct": 1.0,
-        "date": "2026-12-15",
-        "symbol": "TSLA",
-        "name": "Tesla",
-        "sector": "Automobile",
-        "region": "US"
-      },
-      {
-        "price": 349.95,
-        "pct": 0.53,
-        "date": "2026-12-15",
-        "symbol": "AVGO",
-        "name": "Broadcom",
-        "sector": "Technologie",
-        "region": "US"
-      }
-    ],
-    "us_down": [
-      {
-        "price": 119.22,
-        "pct": -3.56,
-        "date": "2026-12-15",
+        "price": 137.77,
+        "pct": 11.75,
+        "date": "2026-12-17",
         "symbol": "NVDA",
         "name": "Nvidia",
         "sector": "Technologie",
         "region": "US"
       },
       {
-        "price": 417.06,
-        "pct": -2.71,
-        "date": "2026-12-15",
-        "symbol": "V",
-        "name": "Visa",
-        "sector": "Finance",
-        "region": "US"
-      },
-      {
-        "price": 161.1,
-        "pct": -2.07,
-        "date": "2026-12-15",
-        "symbol": "CRM",
-        "name": "Salesforce",
+        "price": 507.18,
+        "pct": 11.6,
+        "date": "2026-12-17",
+        "symbol": "AMD",
+        "name": "AMD",
         "sector": "Technologie",
         "region": "US"
       },
       {
-        "price": 120.36,
-        "pct": -1.83,
-        "date": "2026-12-15",
+        "price": 58.59,
+        "pct": 9.21,
+        "date": "2026-12-17",
+        "symbol": "INTC",
+        "name": "Intel",
+        "sector": "Technologie",
+        "region": "US"
+      },
+      {
+        "price": 389.05,
+        "pct": 7.87,
+        "date": "2026-12-17",
+        "symbol": "AVGO",
+        "name": "Broadcom",
+        "sector": "Technologie",
+        "region": "US"
+      },
+      {
+        "price": 120.01,
+        "pct": 6.75,
+        "date": "2026-12-17",
+        "symbol": "ORCL",
+        "name": "Oracle",
+        "sector": "Technologie",
+        "region": "US"
+      }
+    ],
+    "us_down": [
+      {
+        "price": 1325.0,
+        "pct": -0.46,
+        "date": "2026-12-17",
+        "symbol": "LLY",
+        "name": "Eli Lilly",
+        "sector": "Santé",
+        "region": "US"
+      },
+      {
+        "price": 120.12,
+        "pct": 0.58,
+        "date": "2026-12-17",
         "symbol": "WMT",
         "name": "Walmart",
         "sector": "Consommation",
         "region": "US"
       },
       {
-        "price": 262.57,
-        "pct": -1.51,
-        "date": "2026-12-15",
-        "symbol": "GOOGL",
-        "name": "Alphabet",
+        "price": 328.73,
+        "pct": 0.66,
+        "date": "2026-12-17",
+        "symbol": "AAPL",
+        "name": "Apple",
         "sector": "Technologie",
+        "region": "US"
+      },
+      {
+        "price": 423.64,
+        "pct": 1.12,
+        "date": "2026-12-17",
+        "symbol": "V",
+        "name": "Visa",
+        "sector": "Finance",
+        "region": "US"
+      },
+      {
+        "price": 60.48,
+        "pct": 1.48,
+        "date": "2026-12-17",
+        "symbol": "NFLX",
+        "name": "Netflix",
+        "sector": "Médias",
         "region": "US"
       }
     ],
     "eu_up": [
       {
-        "price": 98.72,
-        "pct": 0.49,
-        "date": "2026-12-15",
-        "symbol": "SAN.PA",
-        "name": "Sanofi",
-        "sector": "Santé",
+        "price": 1226.0,
+        "pct": 2.39,
+        "date": "2026-12-16",
+        "symbol": "ASML.AS",
+        "name": "ASML",
+        "sector": "Technologie",
         "region": "EU"
       },
       {
-        "price": 49.62,
-        "pct": 0.26,
-        "date": "2026-12-15",
-        "symbol": "BAS.DE",
-        "name": "BASF",
-        "sector": "Industrie",
+        "price": 45.19,
+        "pct": 1.2,
+        "date": "2026-12-16",
+        "symbol": "IFX.DE",
+        "name": "Infineon",
+        "sector": "Technologie",
         "region": "EU"
       },
       {
-        "price": 27.18,
-        "pct": 0.0,
-        "date": "2026-12-15",
-        "symbol": "DTE.DE",
-        "name": "Deutsche Telekom",
-        "sector": "Télécoms",
+        "price": 450.1,
+        "pct": -0.02,
+        "date": "2026-12-16",
+        "symbol": "ALV.DE",
+        "name": "Allianz",
+        "sector": "Assurance",
         "region": "EU"
       },
       {
-        "price": 58.34,
-        "pct": -0.1,
-        "date": "2026-12-15",
-        "symbol": "ITX.MC",
-        "name": "Inditex",
-        "sector": "Consommation",
+        "price": 45.96,
+        "pct": -0.11,
+        "date": "2026-12-16",
+        "symbol": "CS.PA",
+        "name": "AXA",
+        "sector": "Assurance",
         "region": "EU"
       },
       {
-        "price": 184.58,
-        "pct": -0.13,
-        "date": "2026-12-15",
-        "symbol": "AI.PA",
-        "name": "Air Liquide",
-        "sector": "Industrie",
+        "price": 73.8,
+        "pct": -0.15,
+        "date": "2026-12-16",
+        "symbol": "TTE.PA",
+        "name": "TotalEnergies",
+        "sector": "Énergie",
         "region": "EU"
       }
     ],
     "eu_down": [
       {
-        "price": 252.0,
-        "pct": -3.06,
-        "date": "2026-12-15",
-        "symbol": "SIE.DE",
-        "name": "Siemens",
-        "sector": "Industrie",
-        "region": "EU"
-      },
-      {
-        "price": 73.91,
-        "pct": -2.75,
-        "date": "2026-12-15",
-        "symbol": "TTE.PA",
-        "name": "TotalEnergies",
-        "sector": "Énergie",
-        "region": "EU"
-      },
-      {
-        "price": 165.55,
-        "pct": -2.7,
-        "date": "2026-12-15",
-        "symbol": "EL.PA",
-        "name": "EssilorLuxottica",
-        "sector": "Santé",
-        "region": "EU"
-      },
-      {
-        "price": 370.4,
-        "pct": -2.67,
-        "date": "2026-12-15",
+        "price": 357.7,
+        "pct": -3.43,
+        "date": "2026-12-16",
         "symbol": "MC.PA",
         "name": "LVMH",
         "sector": "Luxe",
         "region": "EU"
       },
       {
-        "price": 1198.0,
-        "pct": -2.12,
-        "date": "2026-12-15",
+        "price": 160.4,
+        "pct": -3.11,
+        "date": "2026-12-16",
+        "symbol": "EL.PA",
+        "name": "EssilorLuxottica",
+        "sector": "Santé",
+        "region": "EU"
+      },
+      {
+        "price": 1165.0,
+        "pct": -2.75,
+        "date": "2026-12-16",
         "symbol": "RMS.PA",
         "name": "Hermès",
         "sector": "Luxe",
+        "region": "EU"
+      },
+      {
+        "price": 245.55,
+        "pct": -2.56,
+        "date": "2026-12-16",
+        "symbol": "SIE.DE",
+        "name": "Siemens",
+        "sector": "Industrie",
+        "region": "EU"
+      },
+      {
+        "price": 179.08,
+        "pct": -2.45,
+        "date": "2026-12-16",
+        "symbol": "SAP.DE",
+        "name": "SAP",
+        "sector": "Technologie",
         "region": "EU"
       }
     ],
     "news": [
       {
-        "title": "Wall Street termine en hausse - Investir Les Echos",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQnVrenJhZENMcFlETVNRLXlsdkk1ZnJFQ2g1bmZkOVJmLU45YWhOb0pIQWtnR0lhNTl0T0RXcktlWEtIenhjYmM1dFk3TU9DamdMNTVpS3V2S25yTXp5cTVBRXFqV3ZlVFdxZk1QSmE1d1hvb3ZQVmxTaGhORDEtWXNnOThpdWVEQ3lPdjRDbGhzZ1EwazBPYTVxUTgzSElJZjNsaw?oc=5",
+        "title": "Réunion de la BCE sans surprise, le Cac 40 se reprend, mais grâce au net rebond de la tech à Wall Street - Investir Les Echos",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNYmd3MlVoNUUxdDNrQVhXNTVqLS1xX1Jvd0wzS25UcGFXc3l4NVE5d0J5YXNodVBSMnk0eVlaV2MzS3J2d0syWlhoeERoUmxxMUJtT3lNdEtDSmJ5QVVwd2djU2NIWmZORUZSWGlBdXQ0YjVWX0tuMzBnRU5WZm9heUlpN0Q0Q1hqY3NvYW9DbXRTLVIwUl8yVl9qaHE2dW9KcWdHM2xXZ3VnLWFSamxvUWtzV0duTWszN09JZUp1UE1SVjNrT19tTGdVYlUzcTZVQlhtTTBIYTJpNmtKdlo3eF9IY2UwMVAzSHRuY0laOHM1dVFRS2NzdXF3TnNUNG1Bd0tV?oc=5",
         "source": "Investir Les Echos",
-        "published": "16/12/2026 22:43"
+        "published": "17/12/2026 17:38"
       },
       {
-        "title": "Wall Street : Jabil bondit, les indices hésitent avant la Fed - Le Revenu",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVWVaOExRbHdXQXQ3RG4zb2JLbndSRGt2M1FGSUgzZk5rUkpHTW41YVloOENyUHNWRXFBT01FWkNvZDQ3UnZJeVJqSnlQank2dEE1UnpDWkJ0MmZxckRlb2hqZkUzOUNlZXZiRVhGZmZMUnRHMGpUODFwYzhjbHE3YU1JOEJWWV9DRG9MX0YxandxWkF1dzdMQXM1WjFOZEtTbTRzeVVvYlcxQmM?oc=5",
+        "title": "Nvidia amplifie la hausse de Wall Street - Boursorama",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUHFicFBKcG12NmhRU0x2ZTJkVmFiXy1GbW1teExRMmRjbmZNTDVxbWM0clZOMlJCV240VkN6T3FhWExrRWlqODQyZFpFMGYyY1dIUUY4ZV85X3VhWmRnQUozeElJc2EtWVF2anYtcnE2b3Z3RXktMGxUZ1NhbWlEQTZnNlVaOEFIbXNUa3RZdTE4dlZqaWZfR0lhOERQZXFZMm1nOWlVejgzcUtzcnlyU0Z6YzhyTEFkNUHSAb8BQVVfeXFMUEN6SjI2YkkxajVGVWo3VlhVM0Y1WkVER0R5NXFzMXkzMV9MQm9yXzF0OUVtMGZZaGlaUnhhSHAtNzVhNGlGSGZ4YmVfcGdjUDFKN0JxR3BUWWR1Mk5UeExjMW5Od3gyV2NhaGsybVdQOFdyZkg4WVZFenFYRThkRzlZZm5TWXNMcVoxQXJtbVphbzNIeFl2SHRkdU5DeTdHNmpVN01DbzRvNW9CZk50NEJ5VWtPdFZUQ21ORjdWYkk?oc=5",
+        "source": "Boursorama",
+        "published": "17/12/2026 23:00"
+      },
+      {
+        "title": "Wall Street : le Nasdaq bondit de près de 3 %, Nvidia s'envole - Le Revenu",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV2JZd1IySm5RZ19CN3BPZGxXaFRhcGNfdExWb2pkOWZQQ0laVmNZbHpmT2h5N2xoOUx4ZTFGX1M2NnZLRUkySXp6a1BYTmZJR3lnQmw2a2RoZXNFemxtZWdvRkR2UUtQTUhrb200cWoxZm9qUVNGSnBHUTlwbXlDQ3pDR1VtYUpuTGRkcGd3ZlJUOHcyNE1iVW9jUExFQkw4Z1FUZU5PZV82WnJCSXBMUmp3?oc=5",
         "source": "Le Revenu",
-        "published": "16/12/2026 18:28"
+        "published": "17/12/2026 18:29"
       },
       {
-        "title": "CAC 40 : La Bourse de Paris attendue en baisse après le nouveau repli de Wall Street - Zonebourse",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQa2I4SXM5THB2aXI5M3c5c1Z4RE9qb05fZ3o4a191SVVkNVl6YUstNWJMaEFIb3ZZSFBKd0dJaW1ZdW5sWEpKNDEwSGRBS2JyNW55TkVOejV4VDQ3eUx0ZWpsaC1Da2pCOW82OUVKYk1RbElNMUh0N0tWLUp0czJtWGpmSDk1VlZTdW9Ca1VTZS1EREhOTGJwWDY4SXQxZ3NMQkVJT0dnaUUyWklweExmQzJPSU1CakdUcHlQWFFxSFJJME9xYzJZLTBTU3ZVMEFrZmMycHFqdXcxaVU?oc=5",
-        "source": "Zonebourse",
-        "published": "16/12/2026 08:41"
+        "title": "Nvidia amplifie la hausse de Wall Street - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9peHQtZ0pOdFVBOEVrNU81WFgxZHFzRUVzM05xWVNEb0U2WkZBckliaHRhSlRZN0RUSE40QmR4aUROWEZGS3BBQW8wRHZqT1dmRHFzeHIwYTk4M1h6eHRBOW05clBOdFNUb3B0WWdSc3pKbTVvYmJr?oc=5",
+        "source": "TradingView",
+        "published": "17/12/2026 23:00"
       },
       {
-        "title": "Wall Street retrouve des couleurs à la faveur d'un regain d'optimisme dans l'IA - Bourse Direct",
-        "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxONExpNnh3dlJiS2dFQk1WczNvS3hONmZhNEdwMmtDU2Z0ZXFsMHFuMlp4RVNsYzdfX3FRQXQzU0hIZ0ctQks4elR6WDBtNDZ3dUNxRjRQQURZTUJJTmJOVFgwWEZLQl9EQTlSSXhhejlGbk9rY3B1SWFyd0cyMVZxd1ZUVE9BcWltM3hxRWFyU0l1OS1mQndwajJLZVdJbWx6MmNsM2x3WFpuM1pZdlpLNFJsQkFESFh1VzV6TkYwZUZSb3pzNzExQk4wRW9GZTY0bGZNVXkzd0t1TjBZSkpnMGFkd2lpRHllaWJRbWR2Tk4tLTl0dzZpUDI1QzhvZ3MzRGh3MFZUNmxNWjRTQXBhR2pra0FGWThEWmw3anBLUE5leFBiSEFwMzl4T3hnNXA5bV8zSFB6V0wxQTA1SXNfXw?oc=5",
+        "title": "Wall Street ouvre en forte hausse, la tech poursuit son rebond - Bourse Direct",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOXQwS2tPZ1pxNGIyYlR2emE5Wm1HazBSdVFoLXBEQkM2OEhvMGdTcWVXcEFvSUNjRzJtRHdwQ09JeDdsU2IzM1Y2ZmpwcDUzOV9pOUViUjZuSnV5dDRSNEdhX2N5NGhiM2MxeFJjSWJEWjVVS09uYUQ2UHFpVERMR3l0U3pnb09RclJpWFAxcGxJeEZNYlh2NWRWSV9uTjBrWm5mV0luMzMyOHZrWlRMbVFCdUhmSnVKSXFMRU91TUtLakIyTWlVNEhoZzFMREdqSFdjS3NHbVlxeTZYN2lia09NTEJ4OXVZb2d2M1YxMkdKUQ?oc=5",
         "source": "Bourse Direct",
-        "published": "16/12/2026 23:13"
+        "published": "17/12/2026 20:02"
       },
       {
-        "title": "Wall Street clôture en hausse, la tech réussit son rebond - Boursorama",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUllPZF9FdUhPcTVjc3FwZFJoU0ZlOGVpeGRjTWpqcXZPdVM0YWxuN0x0STQ0TnFucGpUOWY0UGRpSFVnMFpIb0NwV3NDV29tbUhweDVBcTJrY1pDcTBITXRKUEh0V1ZTUXhDbGdoaFV2NVFYckNndHBJZ0treXVsUVdFejdmQjROc096SnNmYzZWWE1UU0ttUjBIU21UMHlnZE1WUjEzQ0VtLTczb0UwMk9NN3hyVW5rS1N6c1lnakJ2WmFRYVU4OExIZHRKTnfSAdQBQVVfeXFMTXFRdGxKUnRPLUZVU1FQTFRiM2dHeUZ2b01RQ3c3YzFXLVRGZzFGZl8wWnZGcTZfR1U0Nmswd2NCUFVnOUEzNEs1TXROaFdDVmVVTmIwMVlLMHlUSlFKM3g0X0dESmNlOEFwSXRNRkJCdkM5cUJJNlVJWExQSUMyMG5GeVZOeXlsTzBZQ2t3MnZsbUFzbzc1MXhDV20tVjNQMWlUTlM0dkRYeEVEVnZZMzZSU051Qkc5aXFCX2dwRjJnVHFldkRNY1phWDBVYlVpQ1dobGE?oc=5",
-        "source": "Boursorama",
-        "published": "16/12/2026 22:57"
+        "title": "Wall Street ouvre en forte hausse, la tech poursuit son rebond - Yahoo Finance France",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMkdfNE9UaU9ONDdDZ05XRU5EeHd4dV92UjV5NXVFTEhkcFkzbjZOTEQ5UjVyNmFrT19pNFdrV2FHOUFNXzBCSzRVWDY0TG04VDZfaF93a1FMckdIWmxDVFdTTGd3YlpyVFNtZ0tUWk04alQ4VnhfYnFySUEtcjBGaW05SFh4Q1diWDhPdGJn?oc=5",
+        "source": "Yahoo Finance France",
+        "published": "17/12/2026 16:26"
       },
       {
-        "title": "5e séance de baisse consécutive pour le CAC 40 ! Le journal de la bourse du mercredi 16 décembre 2026 - MoneyVox",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS2pPVGt3SFJWRTZOMndNbXp2Z1E2TllhbEU2aVBrSEppUl9QWF9KX3BNTDlQajZ2eEJoMTNpSWxGb195eUVfS3ZQUm5KVDJ4ZDZOV3hEc1VUSHFmdFl6Wk5EeTJfaFFKQTBTYnhDLWNYU1VkQ1FRakEzZlhXYzZYSnRFSDR0cTdtcllMcVB5YndKeE5aTFlKbDdGWDFQaXA1N1pKSW1URzhiWEJMYWpiaDZqVkFrcGRnOS1xYWtXX1BzNlJwaHRIMjBvajFOVk5zSHVHQmY0NjZVaWlGaktwSWFn?oc=5",
+        "title": "Trading Day : Nvidia propulse la hausse de Wall Street - Zonebourse Suisse",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVEN0eHNaVXQ4U01aZ3NFSW43NHVnb3FRRnhNcEszcWhZcy1ZYkZaa0F1RVJ0Tkg0c3RXaTJnd1Q0N2ZKdDB0QmRGeVU5T1pFdzh4cHRNeVpERTNBR1lrNkotMHkwVEZVUG9GUkhZTklmT1ppWFlJY3JnUVBoTENNY1h2WW1va0pqalNITWdpZEotQ0pKaWw3dXBLZXphdzVTNTAxRF9RN2Nwekh3Rk5fUUt3?oc=5",
+        "source": "Zonebourse Suisse",
+        "published": "17/12/2026 23:02"
+      },
+      {
+        "title": "CAC 40 en hausse, L'Oréal, carry trade... Le journal de la Bourse du jeudi 17 décembre 2026 - MoneyVox",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORjdoc3ZrOThNcFNkT3dvdGI2ZDdSQkFCRk43aHpYSnJIWWx3M1Q3VVVXX3ZuYmN1V2RnRVozbWp0UmFVM0sxRV9fQ0I0UFg0ckVnT0pmdENzZ1NKM2E1eEJCRVdGTzlWcjN1cUt4bW1tTVRJak13RVFwOGpLMURiSXYxc3BkbHAzZEliQWtBNkxyUW8wLXZZS0d5U0RZOWJEZlVSMEtYcGJzdzNES3hYMXpaSC1VQ0w4SmtmMnduMS1MOE01bWtYekFWMFpwZw?oc=5",
         "source": "MoneyVox",
-        "published": "16/12/2026 19:11"
+        "published": "17/12/2026 18:19"
       },
       {
-        "title": "Scandale Nvidia : la chute du géant des puces fait trembler Wall Street - Sciences et Avenir",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOelZhckppMldKQTloVDlHNkRhZnRRM3VNejI0eXpEWHpVcmdTQTFSeFpFR2NHTk13cjRpc3RiN2tXR1ZzOXg1TjB6aC1VQl9IcjlaSnoyeUtCeVplNi1JOXdnMjFsR0IyNElUX09FSXZWUVVjUFJXb3B1RHJyS2FBa2Z1RWNoOE1SMnpwSkc0Z2pDQVl3VVppajZ1alBGUXRfRHAwYnY1Y1hxS1ZVaV9fUG5fM0ZfSVR1RTVPZzJCdUNyZldBajhJdlBuajREa2RhQzk4U3RFWGxqOS1q?oc=5",
-        "source": "Sciences et Avenir",
-        "published": "16/12/2026 12:11"
-      },
-      {
-        "title": "Cac 40 : Fébrile avant la dernière réunion monétaire de la BCE de 2026, le CAC 40 s'enfonce en direction des 8.000 points - BFM Bourse",
-        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPbmdvT3VMSGxCX3ZWVHVfd1JSMkpnUi1RcWR4b2VqMnVMNXEwa2V3ZXBrYzJUbDU4dTNFa3NvSEE1UFl1SXBNUTZRNGV2TjlsLUMyaWZYUkR4d2pDSkJ1c0FWalItY1VQV1ZsY2g4SW5NMTlYMVBVWG5JeVRkdGFrZjlKX0lKQjFZN21feU1zZkVWdk9mVmpPc0s5STJPSl9OMi1hMHZtMzFYRHVHTWtRVmFnc19vZXZMTFBEbkYxcnRneTZvQ2pMc00xRFF5QkNtTlFLUjBsYUMxb09wRFQ4ZXhSUXRhSTl0bmFBZHFKaVlqekJFNTFoaFd0MGtfNDE2dm1UZ0pkSzlkUGM2UjhJNWJwekRoOGs?oc=5",
-        "source": "BFM Bourse",
-        "published": "16/12/2026 17:44"
-      },
-      {
-        "title": "Le Cac 40 reste à l'écart du rebond annoncé à Wall Street, STMicroelectronics se distingue grâce à Amazon - Investir Les Echos",
-        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNS1Y4STh2elV2UUNHWlAyYTdYTUNFRWNyYWdCZE9hMGQyMFVVbGpJcnJJUHRxcHo2T1FCb1JGb203MndLLU5GZDBMOWp1RkVCQVprRHVtTnVmcXNTMHFGODEzZHNHbTd4Uk1aU3M5U0dHZUpmVlZfbWFybXNtNHZhVUE1S2JYVkFkYjFicndPQ0ludVFKbzZKS3g1QVd4WmNWZDZmcTlvX09TY01NUFpXNnY3b0tpNW9JV3R0UnhJbVFicGRic0VTaUdwalp5UXNFdXpnbXA0WXJFQ2g4WERHMXNzUE1vODVrRmd2VGg1TkpiUXpGYkNaQVpjN0Qwako3QVZFZg?oc=5",
+        "title": "CAC 40: La Bourse de Paris clôture dans le vert après le grand raout de la BCE - Investir Les Echos",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT3VKcy1JY21mdzZxYVRhc1JRZmJZNHRrR1lEbjZzaTdNN3dQeEFfN2JqOEo2WHdpUDIwdDU4ak1sZGdPOUxEUlhIbzBQazFSbXBMaVQydm9keWZRYVRKWmwxUjVzbmw4enpDY1lWblFSVGxwbjV1S3h4WFh0bm9QNEJxNW55QkNkZ2JPc3ZfTVExV3dyZWlNUGZhU2FabUFfZGZZWU1aLTk2cHFKMFJRZk5nTFdVUXI4TDFXcGhMSV9JaXNnNWowd3daTWFTRXRkLUV5RGM2blBNRndTT0xOeXZocWw?oc=5",
         "source": "Investir Les Echos",
-        "published": "16/12/2026 12:48"
+        "published": "17/12/2026 17:49"
       },
       {
-        "title": "CAC 40 : La Bourse de Paris évolue en nette baisse après le nouveau recul de Wall Street - Zonebourse",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRXJHaEswNzdxS1l5ajZyRFc5R2xHRG9MNXZHaXhNUzNvUEdtSkQySllpSTRKV0hrNHYzamRobk9hVjR2akhjSjNrWlJka1Zpd1RzY2dSSE9rYlRNY3BaTERRclZWWlptWDdDQTFoQmdqRXJ3Nm9RaURqSGg4OHBualRIeldveU5uNXZZZC1NR290aFh3YWpiOWtFeGFhOGMwTzhHLXdrblV5bEQ2cjRLWVNwQkVHS3hzQm9QWjhaLVJvWHZLaHJ6LWt4cVVTTmswdEcyVDQ5SUx0dU9SRzRTSg?oc=5",
-        "source": "Zonebourse",
-        "published": "16/12/2026 09:27"
+        "title": "Cac 40 : Relancé par l'euphorie à Wall Street, le CAC 40 brise sa spirale baissière - BFM Bourse",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdHVCX1Y2WXNwbDZKTzdWRldnemNaLVVyWjNBZzVUTUk4NlAtaW1oZ1o1eWw2R2duZU9VeEIxVzg1aEpaaWZzY1dNVFk2cWRuZGlycW5zSmhvTEsxcnZZVnFMWWJnRkVZa3Q2VzBGdWZHODg5YktqWWZrYWU1eHNBU1hIX1pHaEE4UHN4aUxTeWI2LXdnVm9HZ3R6STM0N2I4ZHZWNXVKOHBvazNfa1dPRjNHTHZvcGoteDhqRDNweFNTNHBYQm1PaEpzamViTTA3OEJwdmFoYkd1a2Q3a29SazFKOFl3dw?oc=5",
+        "source": "BFM Bourse",
+        "published": "16/12/2026 23:57"
       },
       {
-        "title": "Wall Street ouvre en ordre dispersé, la tech avance - Boursorama",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeGtlbE9kNmZqUHBDTmcyblh0R1B4b0hzRjR5aHZ2SW5fem1jcWRrcmRFa0gxX2I5ZGhrc21uQUxsZklEWXV5dUJGdWVCcnJ1NGxncVZVbFVJb2d5UTJpdndmMUdLcGdOcHlhWlJVdFRkQzRLaFVsNkVvd29xY2c4V0FLeTRVSG13VGhYbDVCTGtmd1dQZGdHRlhUc0VQUEE2elRzUzhGV2ExOTF1WXJUdzBFWk1ZZFpBdTBWRTFYRm9pNF9WYWFz0gHMAUFVX3lxTE9VdklVUV82QUJBQU16dHZiUDVLelVkdGsyeXBxQ09QdkxhUDBFbFpkVzFFMDVpT3FKTkZqZm42TWVidjlJNlF4SXBXb1pWMU05SnlvM3pnSlFTZVJUa3NpLWFhSlA1WGRyWUVxeEJ4NTBzVHd0eEcxbGRaRE5ONHdxZnJHLWFPaDdlWHFGd0NsdnAxRU1vRnVkTk1TbThnOGpTWUhkTllUUUFvWkhmSU1seHlIcDkzdzhVOXJ6dzNtS211dnFkY2N6eGloSA?oc=5",
-        "source": "Boursorama",
-        "published": "16/12/2026 15:38"
+        "title": "L'Europe portée par Wall Street, la BCE relève ses taux - ABC Bourse",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc1g3cUdobkcwRFRMVWN3bzFVRHdyV0tRUG9uZ2lhOHdhVUFoZURpbzVIS1pFdEJqNkpOVVFWTG9BZUhnVTdDM2dBZG9uNGl5WWFLclg2bnoxNU51a2pJRW5yQkNLWGl4XzJpcDhZVUNWVWkwU240X21UV3lCa2xNVThvM3ZVd01DcnE0NjVkY2Y0Q3FCeW5kZDFxVQ?oc=5",
+        "source": "ABC Bourse",
+        "published": "17/12/2026 18:06"
       },
       {
-        "title": "Net rebond en vue à Wall Street après les pertes de la veille - Bourse Direct",
-        "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOQlRyR2M3WEplcEs3VnZZWmFfb2tXbWl0R0tZSUU5SVVRSWd2ZnFWd2VNbV9FUHFRTlRrUTJUS2xwVUJZQTh6VVZIV093NDZUdnJrVkpZZGdrY3FGbWQwR29wdjNKWmVydjQzb2FIWHFFY25kSjA5MUk1YmtqRHgwbHVOcmJ1R2c0WmRVOHpXN08xVlhGSGlERDJHNmgtWWhVRjRIWmhoclhydFBDWEprc1hXQi1uZ1UxblByTmJSZjZadFZCdFdqek5tLWJjdzJZb2pFd1EzdjhZN0JhQnk4Tm9nY21kdTdvZDFLZ0hIdkxoMDlOTTEzZnM1YnNMbDBINU5jYnJ3WXRUaU03SWJiSDRTbE9BdE1HdkU1Y0tKdjBmRlZnWmNHRQ?oc=5",
-        "source": "Bourse Direct",
-        "published": "16/12/2026 19:28"
+        "title": "CAC40 : Paris rebondit, Aubay et STMicroelectronics s'envolent - Le Revenu",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMl9ZalFwOU9SNWZ5NDQwLXBRM1JzWWJLMFFKWHRzZHl2UVhfOHF4ZGxUTXpNWE5nM3NqTXJybm94UkJiN2JVb0NVYWlWUFJKTDEyTkp2TEE2RzV1VGlEenRZNTdWUzB2U3hXNnJJNlVwc0U4bFBLOEVFLTFLQjNNa2VZWE8zMktEVWVxQlBveEhDc3hFTkNKRmU2bHVFMExvQUR4NGZzVGR4MjA?oc=5",
+        "source": "Le Revenu",
+        "published": "17/12/2026 18:26"
       }
     ],
-    "weekly": [],
+    "weekly": [
+      "Comparaison entre les instantanés du 2026-12-15 et du 2026-12-18 (pas nécessairement le rendement officiel de la semaine).",
+      "- S&P 500 : +3.22 % entre les instantanés",
+      "- Nasdaq 100 : +5.27 % entre les instantanés",
+      "- Dow Jones : +1.60 % entre les instantanés",
+      "- Euro Stoxx 50 : -1.18 % entre les instantanés",
+      "- CAC 40 : -1.51 % entre les instantanés",
+      "- DAX : -1.36 % entre les instantanés",
+      "- Marchés émergents (ETF EEM) : +4.45 % entre les instantanés",
+      "- VIX : -17.05 % entre les instantanés",
+      "- Taux US 10 ans (proxy ^TNX) : +2.35 % entre les instantanés",
+      "- EUR/USD : -0.20 % entre les instantanés",
+      "- Pétrole Brent : +6.05 % entre les instantanés"
+    ],
     "disclaimer": "Prix Yahoo Finance via yfinance, possiblement différés et indicatifs. Classements sur 20 entreprises par région, pas sur l’ensemble du marché."
   }
 }
